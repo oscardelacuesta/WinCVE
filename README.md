@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://github.com/oscardelacuesta/WinCVE/releases/latest">
+    <img src="assets/wincve-banner.png" alt="WinCVE - Explorer & Control Center" width="100%">
+  </a>
+</p>
+
 <div align="center">
 
 # WinCVE
